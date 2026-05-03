@@ -1,0 +1,73 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html) and the format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+### Added
+- Placeholder for features merged but not yet released
+
+---
+
+## [1.2.0] -[DATE]
+
+### Added
+- Support for additional output formats
+- New `--verbose` flag for detailed logging
+
+### Changed
+- Improved error messages when configuration file is missing
+- Updated dependency `requests` to 2.32.0
+
+### Fixed
+- Resolved issue where script would silently fail on invalid input (#42)
+- Corrected encoding issue on Windows with non-ASCII file paths (#39)
+
+---
+
+## [1.1.1] - [DATE]
+
+### Fixed
+- Patched crash when running against empty directories (#35)
+- Corrected incorrect exit code on partial failure
+
+### Security
+- Updated `cryptography` to 42.0.5 to address CVE-2024-XXXXX
+
+---
+
+## [1.1.0] - [DATE]
+
+### Added
+- Configuration file support via `.projectrc`
+- Dry-run mode with `--dry-run` flag
+
+### Changed
+- Refactored core processing loop for improved performance
+- Moved default output path from `/tmp` to `./output`
+
+### Deprecated
+- `--legacy-mode` flag; will be removed in v2.0.0
+
+### Removed
+- Dropped support for Python 3.8
+
+---
+
+## [1.0.0] - [DATE]
+
+### Added
+- Initial release
+- Core functionality for [brief description]
+- CLI interface with argument parsing
+- Basic logging support
+
+---
+
+[Unreleased]: https://github.com/your-org/your-repo/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/your-org/your-repo/compare/v1.1.1...v1.2.0
+[1.1.1]: https://github.com/your-org/your-repo/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/your-org/your-repo/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/your-org/your-repo/releases/tag/v1.0.0

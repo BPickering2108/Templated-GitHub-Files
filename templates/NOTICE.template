@@ -1,0 +1,13 @@
+[Project Name]
+Copyright (c) [YEAR] [NAME]
+
+This product includes software developed by third parties.
+
+---
+
+[Dependency Name] ([Version])
+Copyright (c) [Year] [Dependency Author]
+Licensed under the Apache License, Version 2.0
+[Any specific notice text from that dependency's NOTICE file]
+
+---
